@@ -1,5 +1,5 @@
 [In Progress]
-## Features
+# Features
 
 ### Achievements
 
