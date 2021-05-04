@@ -7,7 +7,7 @@ There are 4 achievements in OAD that you can get naturally by progressing. Good 
 
 ### Chest loot
 
-For every chest you can find diamonds in, you can find amethysts and black opals too at a reduced rate. Yes, you can even find entire black opal and amethyst tools if the chest has a chance to find diamond tools. It's not that common of course, though.
+For every chest you can find diamonds in, you can find amethysts and black opals too at a reduced rate. Yes, you can even find entire black opal and amethyst tools if the chest has a chance to find diamond tools. I didn't make it that common of course, though.
 
 ### Smithing Table Enchantment Transfers
 
