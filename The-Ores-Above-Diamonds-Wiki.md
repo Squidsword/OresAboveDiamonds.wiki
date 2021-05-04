@@ -4,11 +4,11 @@
 ### Smithing Table Upgrades
 
 For a smooth experience, you can directly transfer all enchantments from a lower-tier material to a higher-tier material.
-There are 4 tiers of materials that are considered:
+There are 4 tiers of materials:
 1. Diamond
-3. Amethyst
-4. Black Opal
-5. Netherite Opal
+2. Amethyst
+3. Black Opal
+4. Netherite Opal
 
 In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot.
 
