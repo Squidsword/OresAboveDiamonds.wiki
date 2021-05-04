@@ -61,4 +61,6 @@ You can pull up the commands by typing **/OAD help**. To see and change the conf
 
 When you're done, you can use **/OAD sync** to sync the config with everybody that is currently in the game so they know that the config has changed.
 
-You should restart the server right after so the effects take place and when everybody joins back, both the client and server will have the updated values reproccessed.
+You should restart the server right after so the effects take place and when everybody joins back, both the client and server will have the updated values reprocessed.
+
+NOTE: This commands module could be very buggy. When I initially made it, I hardcoded all the commands so now it's pretty hard to maintain.
