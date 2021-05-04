@@ -1,6 +1,26 @@
 [In Progress]
 ## Features
 
+### Smithing Table Upgrades
+
+For a smooth experience, you can directly transfer all enchantments from a lower-tier material to a higher-tier material.
+There are 4 tiers of materials that are considered:
+1. Diamond
+3. Amethyst
+4. Black Opal
+5. Netherite Opal
+
+In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot.
+![diamond -> amethyst 1](https://i.imgur.com/zEUDm7p.png)
+![diamond -> amethyst 2](https://i.imgur.com/8kUPnaI.png)
+
+![amethyst -> black opal 1](https://i.imgur.com/0LnFrGT.png)
+![amethyst -> black opal 2](https://i.imgur.com/WRMD7ab.png)
+
+![black opal -> netherite opal 1](https://i.imgur.com/x1ka69E.png)
+![black opal -> netherite opal 2](https://i.imgur.com/GnWx0FD.png)
+
+
 ### Config
 ***
 
@@ -21,9 +41,9 @@ You can also change the config in-game with the commands module if you have OP p
 ***
 The commands module was initially created so that server owners who don't have access to the config file can change the config in-game. 
 
-Many server owners who use third-party platforms to host their servers might have this problem.
+Many server owners who use third-party platforms to host their servers do not have direct access to the config folder or its files.
 
-You pull up the commands by typing **/OAD help**. To see and change the config, use the syntax **/OAD config <config_option> <read / write> <value_to_write>.** 
+You can pull up the commands by typing **/OAD help**. To see and change the config, use the syntax **/OAD config <config_option> <read / write> <value_to_write>.** 
 
 When you're done, you can use **/OAD sync** to sync the config with everybody that is currently in the game so they know that the config has changed.
 
