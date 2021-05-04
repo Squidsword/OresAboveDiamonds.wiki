@@ -18,16 +18,10 @@ There are 4 tiers of materials:
 3. Black Opal
 4. Netherite Opal
 
-In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot.
+In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot. You can then further upgrade this amethyst tool to a black opal tool, and then into a netherite opal tool in a similar manner.
 
 ![diamond -> amethyst 1](https://i.imgur.com/zEUDm7p.png)
 ![diamond -> amethyst 2](https://i.imgur.com/8kUPnaI.png)
-
-![amethyst -> black opal 1](https://i.imgur.com/0LnFrGT.png)
-![amethyst -> black opal 2](https://i.imgur.com/WRMD7ab.png)
-
-![black opal -> netherite opal 1](https://i.imgur.com/x1ka69E.png)
-![black opal -> netherite opal 2](https://i.imgur.com/GnWx0FD.png)
 
 **Netherite gear works too but behaves differently.**
 
