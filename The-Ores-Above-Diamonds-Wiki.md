@@ -21,6 +21,16 @@ In order to transfer your enchantments from a diamond tool to an amethyst tool, 
 ![black opal -> netherite opal 1](https://i.imgur.com/x1ka69E.png)
 ![black opal -> netherite opal 2](https://i.imgur.com/GnWx0FD.png)
 
+**Netherite gear works too but behaves differently.**
+
+You can only upgrade **netherite gear** to **netherite opal gear** by combining it with a **black opal gear**.
+
+![netherite -> netherite opal 1](https://i.imgur.com/NsY2QEk.png)
+![netherite -> netherite opal 2](https://i.imgur.com/igKWeRM.png)
+
+You can also skip materials if you already found an even higher tier of material:
+
+![diamond -> black opal](https://i.imgur.com/HLuJ74t.png)
 
 ### Config
 ***
