@@ -11,6 +11,7 @@ There are 4 tiers of materials that are considered:
 5. Netherite Opal
 
 In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot.
+
 ![diamond -> amethyst 1](https://i.imgur.com/zEUDm7p.png)
 ![diamond -> amethyst 2](https://i.imgur.com/8kUPnaI.png)
 
