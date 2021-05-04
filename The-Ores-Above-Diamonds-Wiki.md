@@ -37,7 +37,6 @@ You can also skip materials if you already found an even higher tier of material
 **You can also transfer enchantments for armors too!**
 
 ### Config
-***
 
 OAD has a config system so you can tamper with the values if you're not happy with the default balancing.
 
@@ -53,7 +52,7 @@ Click on it and change the values to your liking.
 
 You can also change the config in-game with the commands module if you have OP powers.
 ### Commands
-***
+
 The commands module was initially created so that server owners who don't have access to the config file can change the config in-game. 
 
 Many server owners who use third-party platforms to host their servers do not have direct access to the config folder or its files.
