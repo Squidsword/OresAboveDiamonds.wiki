@@ -5,9 +5,16 @@
 
 There are 4 achievements in OAD that you can get naturally by progressing. Good luck finding them!
 
-### Chest loot
+### Chest Loot
 
 For every chest you can find diamonds in, you can find amethysts and black opals too at a reduced rate. Yes, you can even find entire black opal and amethyst tools if the chest has a chance to find diamond tools. I didn't make it that common of course, though.
+
+### Ore Tooltips
+
+Hovering over an ore gives tooltips on its spawn stats. You can do this in creative mode, JEI, or if you just got an ore with silk touch and you're curious.
+
+![ore tooltips 1](https://i.imgur.com/daJAsBs.png)
+![ore tooltips 2](https://i.imgur.com/LmuoVxI.png)
 
 ### Smithing Table Enchantment Transfers
 
