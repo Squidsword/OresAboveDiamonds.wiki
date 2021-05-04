@@ -1,7 +1,7 @@
 [In Progress]
 ## Features
 
-### Smithing Table Upgrades
+### Smithing Table Enchantment Transfers
 
 For a smooth experience, you can directly transfer all enchantments from a lower-tier material to a higher-tier material.
 There are 4 tiers of materials:
@@ -31,6 +31,8 @@ You can only upgrade **netherite gear** to **netherite opal gear** by combining 
 You can also skip materials if you already found an even higher tier of material:
 
 ![diamond -> black opal](https://i.imgur.com/HLuJ74t.png)
+
+**You can also transfer enchantments for armors too!**
 
 ### Config
 ***
