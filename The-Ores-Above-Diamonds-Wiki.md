@@ -13,8 +13,7 @@ For every chest you can find diamonds in, you can find amethysts and black opals
 
 Hovering over an ore gives tooltips on its spawn stats. You can do this in creative mode, JEI, or if you just got an ore with silk touch and you're curious.
 
-![ore tooltips 1](https://i.imgur.com/daJAsBs.png)
-![ore tooltips 2](https://i.imgur.com/LmuoVxI.png)
+![ore tooltips 1](https://i.imgur.com/LmuoVxI.png)
 
 ### Smithing Table Enchantment Transfers
 
