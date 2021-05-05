@@ -15,6 +15,10 @@ Hovering over an ore gives tooltips on its spawn stats. You can do this in creat
 
 ![ore tooltips 1](https://i.imgur.com/LmuoVxI.png)
 
+### Armor strength
+
+How much stronger the armor is than diamond depends on how much damage you are taking each time you get hit. Here is a Desmos graph that compares the strengths of all three armors (the x-axis represents damage per hit): https://www.desmos.com/calculator/6d2l77hwkl
+
 ### Smithing Table Enchantment Transfers
 
 For a smooth experience, you can directly transfer all enchantments from a lower-tier material to a higher-tier material.
