@@ -66,7 +66,7 @@ Click on it and change the values to your liking.
 
 **Almost all config changes need a full server and client restart.** 
 
-You can also change the config in-game with the commands module if you have OP powers.
+You can also change the config in-game with the commands module if you have OP perms.
 ### Commands
 
 The commands module was initially created so that server owners who don't have access to the config file can change the config in-game. 
