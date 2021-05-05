@@ -5,6 +5,12 @@
 
 There are 4 achievements in OAD that you can get naturally by progressing. Good luck finding them!
 
+### [1.16 Only - Netherite Opal]
+
+You can combine **black opal gear** with a **netherite ingot** to give it a small power buff and allow it to survive in lava!
+![netherite opal sword](https://i.imgur.com/oFlWRHd.png)
+
+
 ### Chest Loot
 
 For every chest you can find diamonds in, you can find amethysts and black opals too at a reduced rate. Yes, you can even find entire black opal and amethyst tools if the chest has a chance to find diamond tools. I didn't make it that common of course, though.
