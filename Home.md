@@ -58,7 +58,7 @@ OAD has a config system so you can tamper with the values if you're not happy wi
 
 To access it directly, type **%appdata%** on the search bar and click on the folder that pops up. 
 
-Then click **.minecraft**, and find the config folder.
+Then click **.minecraft**, and find the **config folder**.
 
 The OAD config ( **ores_above_diamonds-{version-number}.toml** ) should be somewhere on the list. 
 
