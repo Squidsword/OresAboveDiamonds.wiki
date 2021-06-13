@@ -24,33 +24,6 @@ Hovering over an ore gives tooltips on its spawn stats. You can do this in creat
 
 How much stronger the armor is than diamond depends on how much damage you are taking each time you get hit. Here is a Desmos graph that compares the strengths of all three armors (the x-axis represents damage per hit): https://www.desmos.com/calculator/6d2l77hwkl
 
-### Smithing Table Enchantment Transfers
-
-For a smooth experience, you can directly transfer all enchantments from a lower-tier material to a higher-tier material.
-There are 4 tiers of materials:
-1. Diamond
-2. Amethyst
-3. Black Opal
-4. Netherite Opal
-
-In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot. You can then further upgrade this amethyst tool to a black opal tool, and then finally into a netherite opal tool using a netherite ingot.
-
-![diamond -> amethyst 1](https://i.imgur.com/zEUDm7p.png)
-![diamond -> amethyst 2](https://i.imgur.com/8kUPnaI.png)
-
-**Netherite gear works too but behaves differently.**
-
-You can only upgrade **netherite gear** to **netherite opal gear** by combining it with a **black opal gear**.
-
-![netherite -> netherite opal 1](https://i.imgur.com/NsY2QEk.png)
-![netherite -> netherite opal 2](https://i.imgur.com/igKWeRM.png)
-
-You can also skip materials if you already found an even higher tier of material:
-
-![diamond -> black opal](https://i.imgur.com/HLuJ74t.png)
-
-**You can also transfer enchantments for armors too!**
-
 ### Config
 
 OAD has a config system so you can tamper with the values if you're not happy with the default balancing.
@@ -82,3 +55,30 @@ When you're done, you can use **/OAD sync** to sync the config with everybody th
 You should restart the server right after so the effects take place and when everybody joins back, both the client and server will have the updated values reprocessed.
 
 NOTE: This commands module could be very buggy. When I initially made it, I hardcoded all the commands so now it's pretty hard to maintain.
+
+### Smithing Table Enchantment Transfers
+
+For a smooth experience, you can directly transfer all enchantments from a lower-tier material to a higher-tier material.
+There are 4 tiers of materials:
+1. Diamond
+2. Amethyst
+3. Black Opal
+4. Netherite Opal
+
+In order to transfer your enchantments from a diamond tool to an amethyst tool, put the diamond tool in the first slot and the amethyst tool in the second slot. You can then further upgrade this amethyst tool to a black opal tool, and then finally into a netherite opal tool using a netherite ingot.
+
+![diamond -> amethyst 1](https://i.imgur.com/zEUDm7p.png)
+![diamond -> amethyst 2](https://i.imgur.com/8kUPnaI.png)
+
+**Netherite gear works too but behaves differently.**
+
+You can only upgrade **netherite gear** to **netherite opal gear** by combining it with a **black opal gear**.
+
+![netherite -> netherite opal 1](https://i.imgur.com/NsY2QEk.png)
+![netherite -> netherite opal 2](https://i.imgur.com/igKWeRM.png)
+
+You can also skip materials if you already found an even higher tier of material:
+
+![diamond -> black opal](https://i.imgur.com/HLuJ74t.png)
+
+**You can also transfer enchantments for armors too!**
