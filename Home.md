@@ -10,7 +10,6 @@ There are 4 achievements in OAD that you can get naturally by progressing. Good 
 You can combine **black opal gear** with a **netherite ingot** to give it a small power buff and allow it to survive in lava!
 ![netherite opal sword](https://i.imgur.com/oFlWRHd.png)
 
-
 ### Chest Loot
 
 For every chest you can find diamonds in, you can find amethysts and black opals too at a reduced rate. Yes, you can even find entire black opal and amethyst tools if the chest has a chance to find diamond tools. I didn't make it that common of course, though.
@@ -62,11 +61,14 @@ Then click **.minecraft**, and find the **config folder**.
 
 The OAD config ( **ores_above_diamonds-{version-number}.toml** ) should be somewhere on the list. 
 
-Click on it and change the values to your liking. 
+Open it and change the values to your liking. 
 
 **Almost all config changes need a full server and client restart.** 
 
+If you've never opened a .toml file before or a lot of other non .txt files, it will show up as a blank piece of paper and Windows can get confused on how to open it. You can actually just open this file with notepad or another text editor of your liking like notepad++. Try to open it and when it prompts you to select a program that can open it, click notepad, and if you can't find it click more apps and click it there. If you still can't find it, click "Look for another app on this PC" and click anywhere on the bar near the top directly to the left of the search bar. You should be able to edit the folder path now. Paste in "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories", then press enter, then click on Notepad, and then press open. It should open and Windows will remember what choice you selected for all future .toml files.
+
 You can also change the config in-game with the commands module if you have operator (op) perms.
+
 ### Commands
 
 The commands module was initially created so that server owners who don't have access to the config file can change the config in-game. 
