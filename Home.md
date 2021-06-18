@@ -4,6 +4,7 @@
 ### Achievements
 
 There are 4 achievements in OAD that you can get naturally by progressing. Good luck finding them!
+(Hint: Equip all of the strongest tools and armor in the game.)
 
 ### [1.16 Only - Netherite Opal]
 
