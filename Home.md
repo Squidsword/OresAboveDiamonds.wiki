@@ -46,7 +46,7 @@ You can also change the config in-game with the commands module if you have oper
 If you've never opened a .toml file or other non .txt files before, it could show up as a blank piece of paper and Windows can get confused on how to open it. **You can actually just open these files with Notepad** or another text editor of your liking like Notepad++. Try to open it and when it prompts you to select a program that can open it, click Notepad, and if you can't find it click more apps and click it there. If you still can't find it, click "Look for another app on this PC" and click anywhere on the bar near the top directly to the left of the search bar. You should be able to edit the folder path now. Paste in "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories", then press enter, then click on Notepad, and then press open. It should open and Windows will remember what choice you selected for all future .toml files.
 
 #### Infinite Durability
-You make any toolset have infinite durability by setting the durability in the config to -1 (or really just any value <= 0).
+You make any toolset or armorset have infinite durability by setting the durability in the config to -1 (or really just any value <= 0).
 
 ### Commands
 [Currently not available for 1.17 (OAD versions 7.0.x)]
