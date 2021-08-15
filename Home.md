@@ -3,7 +3,7 @@
 
 ### Achievements
 
-There are 4 achievements in OAD that you can get naturally by progressing. Good luck finding them!
+There are some achievements in OAD that you can get naturally by progressing. Good luck finding them!
 
 (Final achievement hint: Equip all of the strongest tools and armor in the game at once)
 
