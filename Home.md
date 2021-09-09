@@ -1,5 +1,8 @@
 [In Progress]
-# Features
+
+Thanks for trying out the mod! There's a list of basic information about the amethyst and black opal on the homepage at https://www.curseforge.com/minecraft/mc-mods/ores-above-diamonds that should be sufficient for most users.
+
+# Other Features
 
 ### Achievements
 
