@@ -10,7 +10,7 @@ There are some achievements in OAD that you can get naturally by progressing. Go
 
 (Final achievement hint: Equip all of the strongest tools and armor in the game at once)
 
-### [1.16 Only - Netherite Opal]
+### [1.16+ Only - Netherite Opal]
 
 You can combine **black opal gear** with a **netherite ingot** to give it a small power buff and allow it to survive in lava!
 ![netherite opal sword](https://i.imgur.com/oFlWRHd.png)
